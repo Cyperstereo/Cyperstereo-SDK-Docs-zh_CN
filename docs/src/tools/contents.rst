@@ -6,3 +6,4 @@
 .. toctree::
 	
    calibration_tool
+   openmvis_calibration
